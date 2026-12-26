@@ -1,19 +1,9 @@
-<p align="center">
-  <img width="330" alt="matrix banner" src="https://i.pinimg.com/originals/1d/67/5f/1d675febf60233077c6e0ac7733d679e.gif" />
-  <img width="330" alt="matrix banner" src="https://i.pinimg.com/originals/1d/67/5f/1d675febf60233077c6e0ac7733d679e.gif" />
-</p>
+<p align="center"><img src="assets/banner.svg" width="100%" alt="Hard working, not hardly working. Columns of ones and zeros fall behind the words."></p>
 
-## Welcome to a nice corner in the internet
+<h4 align="center">I'm Antony, a computer science and cognitive science student at Rice University. I build data pipelines, AI tools and interactive software, and I'm looking for a Summer 2027 internship.</h4>
 
-Hard working, not hardly working
+<p align="center"><a href="https://antonysa23-meet.github.io/">Portfolio</a> &nbsp;·&nbsp; <a href="https://antonysa23-meet.github.io/Antony_Saleh_Resume.pdf">Résumé</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/antony-saleh-508975255/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:as610@rice.edu">as610@rice.edu</a></p>
 
-<p align="center">
-  <img src="https://media.tenor.com/rI_0O_9AJ5sAAAAj/nyan-cat-poptart-cat.gif" width="120">
-  <img src="https://media.tenor.com/rI_0O_9AJ5sAAAAj/nyan-cat-poptart-cat.gif" width="120">
-  <img src="https://media.tenor.com/rI_0O_9AJ5sAAAAj/nyan-cat-poptart-cat.gif" width="120">
-  <img src="https://media.tenor.com/rI_0O_9AJ5sAAAAj/nyan-cat-poptart-cat.gif" width="120">
-    <img src="https://media.tenor.com/rI_0O_9AJ5sAAAAj/nyan-cat-poptart-cat.gif" width="120">
-  <img src="https://media.tenor.com/rI_0O_9AJ5sAAAAj/nyan-cat-poptart-cat.gif" width="120">
+<p align="center"><a href="https://antonysa23-meet.github.io/#work"><img src="assets/research.webp" width="100%" alt="Disease spread and control: an AI pipeline that reads 45 years of Houston health records. Research at Rice."></a><a href="https://synthinator.onrender.com/"><img src="assets/synthinator.webp" width="50%" alt="Synthinator: a modular synth you play in your browser. Play it."></a><a href="https://antonysa23-meet.github.io/#work"><img src="assets/outdoors.webp" width="50%" alt="Outdoors: an assistant you text that works on your computer. Startup team project."></a><a href="https://antonysa23-meet.github.io/#work"><img src="assets/fragile-world.webp" width="50%" alt="Fragile World: a game of hiding and deduction with a fair AI opponent. In development."></a><a href="https://mcmurtry.rice.edu/"><img src="assets/mcmurtry.webp" width="50%" alt="McMurtry College: the website students use to book rooms and request funds. Live."></a></p>
 
-  
-</p>
+<p align="center"><img src="https://media.tenor.com/rI_0O_9AJ5sAAAAj/nyan-cat-poptart-cat.gif" width="90" alt="Nyan Cat flying past with a rainbow trail."></p>
