@@ -2,7 +2,7 @@
 
 I build data pipelines, AI tools and interactive software. Looking for a **Summer 2027 internship**.
 
-[Portfolio](https://antonysa23-meet.github.io/) &nbsp;·&nbsp; [Résumé](https://antonysa23-meet.github.io/Antony_Saleh_Resume.pdf) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/antony-saleh-508975255/) &nbsp;·&nbsp; [as610@rice.edu](mailto:as610@rice.edu)
+<p align="center"><a href="https://antonysa23-meet.github.io/">Portfolio</a> &nbsp;·&nbsp; <a href="https://antonysa23-meet.github.io/Antony_Saleh_Resume.pdf">Résumé</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/antony-saleh-508975255/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:as610@rice.edu">as610@rice.edu</a></p>
 
 <p><a href="https://antonysa23-meet.github.io/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/research-dark.svg"><img align="left" width="30%" src="assets/research-light.svg" alt="Pipeline steps: scan, classify, extract, check, ask."></picture></a><br>
 <b><a href="https://antonysa23-meet.github.io/#work">Disease spread and control</a></b><br>
